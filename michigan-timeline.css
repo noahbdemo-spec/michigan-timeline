@@ -1,61 +1,58 @@
 
 /* Michigan Senate Timeline Navigation */
 
+/* Compact green navigation buttons */
 .tl-slidenav-next,
 .tl-slidenav-previous {
     background: #006633 !important;
     border-radius: 5px !important;
-    width: 95px !important;
-    height: auto !important;
+    width: 42px !important;
+    height: 54px !important;
     min-height: 0 !important;
-    padding: 6px 5px !important;
+    padding: 0 !important;
     box-sizing: border-box !important;
     opacity: 1 !important;
-    text-align: center !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
-.tl-slidenav-next *,
-.tl-slidenav-previous * {
-    color: #ffffff !important;
-    opacity: 1 !important;
-    text-shadow: none !important;
-    text-align: center !important;
-}
-
-.tl-slidenav-content-container,
+/* Hide navigation titles and dates */
 .tl-slidenav-title,
-.tl-slidenav-title *,
 .tl-slidenav-description {
-    position: relative !important;
-    left: auto !important;
-    right: auto !important;
-    top: auto !important;
+    display: none !important;
+}
+
+/* Center the navigation content */
+.tl-slidenav-content-container {
+    position: static !important;
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
+    text-align: center !important;
     opacity: 1 !important;
-    font-family: Helvetica, Arial, sans-serif !important;
-    font-size: 10px !important;
-    font-weight: normal !important;
-    line-height: 1.2 !important;
 }
 
+/* Center the white arrow */
 .tl-slidenav-icon {
-    position: relative !important;
-    left: auto !important;
-    right: auto !important;
-    top: auto !important;
-    margin: 0 auto 3px !important;
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
     text-align: center !important;
 }
 
 .tl-slidenav-icon::before {
     color: #ffffff !important;
+    font-size: 24px !important;
     opacity: 1 !important;
     text-shadow: none !important;
 }
 
+/* Darker green when hovering */
 .tl-slidenav-next:hover,
 .tl-slidenav-previous:hover {
     background: #004d26 !important;
 }
+
