@@ -54,3 +54,21 @@
     background: #004d26 !important;
 }
 
+/* Improve bottom timeline marker typography */
+
+.tl-timemarker .tl-headline,
+.tl-timemarker .tl-headline * {
+    font-family: Helvetica, Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    line-height: 1.3 !important;
+    color: #333333 !important;
+    text-shadow: none !important;
+    white-space: normal !important;
+}
+
+/* Improve inactive timeline marker contrast */
+
+.tl-timemarker {
+    opacity: 1 !important;
+}
