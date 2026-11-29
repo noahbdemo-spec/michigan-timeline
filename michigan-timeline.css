@@ -1,22 +1,61 @@
-
 /* Michigan Senate Timeline Navigation */
 
 .tl-slidenav-next,
 .tl-slidenav-previous {
-    background-color: #006633 !important;
-    border-radius: 4px !important;
+    background: #006633 !important;
+    border-radius: 5px !important;
+    width: 110px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 12px 8px !important;
+    box-sizing: border-box !important;
+    opacity: 1 !important;
+    text-align: center !important;
 }
 
 .tl-slidenav-next *,
-.tl-slidenav-previous *,
+.tl-slidenav-previous * {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+    text-align: center !important;
+}
+
+.tl-slidenav-content-container,
+.tl-slidenav-title,
+.tl-slidenav-description {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 1 !important;
+    font-family: Helvetica, Arial, sans-serif !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+}
+
+.tl-slidenav-icon {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    margin: 0 auto 8px !important;
+    text-align: center !important;
+}
+
 .tl-slidenav-icon::before {
     color: #ffffff !important;
+    opacity: 1 !important;
     text-shadow: none !important;
 }
 
-.tl-slidenav-title,
-.tl-slidenav-title *,
-.tl-slidenav-description {
+.tl-slidenav-next:hover,
+.tl-slidenav-previous:hover {
+    background: #004d26 !important;
+}
     font-family: Helvetica, Arial, sans-serif !important;
     font-size: 12px !important;
     font-weight: normal !important;
