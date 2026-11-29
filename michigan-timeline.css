@@ -84,8 +84,7 @@
     margin-bottom: 16px !important;
 }
 
-/* Dark date text on pale yellow backgrounds */
-.tl-slide[style*="255, 248, 225"] .tl-headline-date,
-.tl-slide[style*="255, 248, 225"] .tl-headline-date * {
+/* Dark date text on Why Michigan Matters */
+.tl-slide:has(.tl-headline-date):has(.tl-headline span[style*="#222222"]) .tl-headline-date {
     color: #333333 !important;
 }
