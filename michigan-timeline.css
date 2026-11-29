@@ -1,0 +1,24 @@
+
+/* Michigan Senate Timeline Navigation */
+
+.tl-slidenav-next,
+.tl-slidenav-previous {
+    background-color: #006633 !important;
+    border-radius: 4px !important;
+}
+
+.tl-slidenav-next *,
+.tl-slidenav-previous *,
+.tl-slidenav-icon::before {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+.tl-slidenav-title,
+.tl-slidenav-title *,
+.tl-slidenav-description {
+    font-family: Helvetica, Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    line-height: 1.4 !important;
+}
