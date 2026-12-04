@@ -87,3 +87,17 @@
 .tl-full-color-background .tl-text:has(h2.tl-headline span[style*="#222222"]) h3.tl-headline-date {
     color: #333333 !important;
 }
+
+/* White body text on slides with white headlines */
+.tl-full-color-background .tl-text:has(h2.tl-headline span[style*="#ffffff"]) .tl-text-content,
+.tl-full-color-background .tl-text:has(h2.tl-headline span[style*="#ffffff"]) .tl-text-content * {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+/* Dark body text on slides with dark headlines */
+.tl-full-color-background .tl-text:has(h2.tl-headline span[style*="#222222"]) .tl-text-content,
+.tl-full-color-background .tl-text:has(h2.tl-headline span[style*="#222222"]) .tl-text-content * {
+    color: #222222 !important;
+    text-shadow: none !important;
+}
