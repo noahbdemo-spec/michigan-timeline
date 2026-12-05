@@ -121,3 +121,13 @@
 .tl-slide-content:has(h2.tl-headline span[style*="#ffffff"]) .tl-credit {
     color: #dddddd !important;
 }
+/* Media credits: match small uppercase labels */
+.tl-credit {
+    font-family: Helvetica, Arial, sans-serif !important;
+    font-style: normal !important;
+    font-size: 11px !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+    color: #555555 !important;
+    text-shadow: none !important;
+}
