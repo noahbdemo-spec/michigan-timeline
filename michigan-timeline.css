@@ -101,3 +101,10 @@
     color: #222222 !important;
     text-shadow: none !important;
 }
+/* Shrink the AdImpact donut chart on the El-Sayed Wins slide */
+.tl-media-image[src*="2.38.29"] {
+    max-height: 380px !important;
+    width: auto !important;
+    margin: 0 auto !important;
+    display: block !important;
+}
