@@ -108,3 +108,16 @@
     margin: 0 auto !important;
     display: block !important;
 }
+/* Media credits: Georgia italic */
+.tl-credit {
+    font-family: Georgia, serif !important;
+    font-style: italic !important;
+    font-size: 14px !important;
+    color: #555555 !important;
+    text-shadow: none !important;
+}
+
+/* Light credits on dark slides (slides with white headlines) */
+.tl-slide-content:has(h2.tl-headline span[style*="#ffffff"]) .tl-credit {
+    color: #dddddd !important;
+}
